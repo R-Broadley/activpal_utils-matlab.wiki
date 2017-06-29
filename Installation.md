@@ -24,5 +24,5 @@ To update run:
 git subtree pull --prefix +activpal_utils activpal_utils-matlab v# --squash
 ```
 
-[Contents](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Documentation)
-[Next](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Getting-Started)
+|[Contents](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Documentation) | [Next](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Getting-Started) |
+|:-------------|------------:|
