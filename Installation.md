@@ -1,7 +1,7 @@
-# Installation
-A full list of releases can be found [here](https://github.com/R-Broadley/activpal_utils-matlab/releases).
+# Downloads
+A full list of releases and download links can be found [here](https://github.com/R-Broadley/activpal_utils-matlab/releases).
 
-## Install as Matlab Toolbox
+# Install as Matlab Toolbox
 This is the recommended method to install activpal_utils for Matlab.  
 1. Download the latest version of the Matlab toolbox installation file (.mltbx) from [here](https://github.com/R-Broadley/activpal_utils-matlab/releases).
 2. Open the .mltbx file using Matlab.
@@ -9,7 +9,7 @@ This is the recommended method to install activpal_utils for Matlab.
 ---
 
 
-## Add activpal_utils as a module in another project
+# Add activpal_utils as a module in another project
 Before using this toolbox in another project check the licenses are compatible.
 
 #### Git Subtrees Method:
