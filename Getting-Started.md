@@ -14,3 +14,6 @@ Data = load_datx(filePath);
 `uigetfile` will open a GUI interface to select a file to open.  
 `filePath = fullfile(fileDir, fileName)` simply merges the result from `uigetfile` into a single path string.  
 `Data = load_datx(filePath)` opens the chosen file and stores the contents in `Data`.  
+
+|[Contents](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Documentation) | [Next](https://github.com/R-Broadley/activpal_utils-matlab/wiki/load_datx) |
+|:-------------|------------:|
