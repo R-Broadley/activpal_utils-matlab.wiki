@@ -1,4 +1,4 @@
-# activpal_utils Documentation
+# activpal_utils
 
 ## Contents
 1. [Installation](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Installation)
