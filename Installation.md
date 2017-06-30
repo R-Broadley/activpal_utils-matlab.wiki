@@ -21,7 +21,7 @@ git subtree add --prefix +activpal_utils activpal_utils-matlab master --squash
 
 To update run:  
 ```shell
-git subtree pull --prefix +activpal_utils activpal_utils-matlab v# --squash
+git subtree pull --prefix +activpal_utils activpal_utils-matlab master --squash
 ```
 
 |[Contents](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Documentation) | [Next](https://github.com/R-Broadley/activpal_utils-matlab/wiki/Getting-Started) |
