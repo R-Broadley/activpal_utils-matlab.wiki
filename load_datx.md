@@ -39,8 +39,9 @@ The fields of meta are:
 ```matlab
 import activpal_utils.load_datx
 
-[fileName, fileDir] = uigetfile( 'activPAL Files (*.dat, *.datx,)', ...
-                                 'Select an activPAL data file' );
+[fileName, fileDir] = uigetfile( ...
+    {'*.datx; *.dat', 'activPAL Files (*.dat, *.datx)'}, ...
+    'Select an activPAL data file' );
 
 filePath = fullfile(fileDir, fileName);
 Data = load_datx(filePath);
