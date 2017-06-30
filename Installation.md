@@ -16,7 +16,7 @@ Before using this toolbox in another project check the licenses are compatible.
 Navigate to the main projects home directory and run the following git commands:  
 ```shell
 git remote add -f activpal_utils-matlab https://github.com/R-Broadley/activpal_utils-matlab.git  
-git subtree add --prefix +activpal_utils activpal_utils-matlab v1.0 --squash
+git subtree add --prefix +activpal_utils activpal_utils-matlab master --squash
 ```
 
 To update run:  
