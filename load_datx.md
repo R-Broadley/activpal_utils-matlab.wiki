@@ -37,14 +37,12 @@ The fields of meta are:
 
 ### Example:
 ```matlab
-import activpal_utils.load_datx
-
 [fileName, fileDir] = uigetfile( ...
     {'*.datx; *.dat', 'activPAL Files (*.dat, *.datx)'}, ...
     'Select an activPAL data file' );
 
 filePath = fullfile(fileDir, fileName);
-Data = load_datx(filePath);
+Data = activpal_utils.load_datx(filePath);
 ```
 
 ---
